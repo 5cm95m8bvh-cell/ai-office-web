@@ -14,6 +14,6 @@
  * 그 키는 Render 환경변수와 메타 뮤즈 쪽(vault)에만 둔다.
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+  GOOGLE_CLIENT_ID: "424453600561-vrcjgg7rl8bl5dioi8gjb27g8lh8k3jp.apps.googleusercontent.com",
   RELAY_URL: "https://ai-office-relay-v42r.onrender.com",
 };
