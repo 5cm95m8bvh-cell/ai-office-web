@@ -111,7 +111,7 @@
     if (!RELAY) return Promise.reject(new Error("RELAY_URL이 설정되지 않았어요"));
 
     var controller = new AbortController();
-    var timer = setTimeout(function () { controller.abort(); }, options.timeout || 25000);
+    var timer = setTimeout(function () { controller.abort(); }, options.timeout || 45000);
     var headers = { "Content-Type": "application/json" };
     if (state.token) headers.Authorization = "Bearer " + state.token;
 
@@ -137,7 +137,7 @@
         });
       })
       .catch(function (error) {
-        if (error.name === "AbortError") throw new Error("서버 응답이 늦어요. 무료 플랜은 잠들었다 깨는 중일 수 있어요.");
+        if (error.name === "AbortError") throw new Error("서버 응답이 늦어요. 무료 플랜은 잠들었다 깨는 중일 수 있어요 — 30초 뒤 자동으로 다시 확인해요.");
         throw error;
       })
       .finally(function () { clearTimeout(timer); });
